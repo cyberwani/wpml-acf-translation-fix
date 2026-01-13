@@ -1,0 +1,19 @@
+{
+	"name": "wpml-acf-translation-fix",
+	"title": "WPML ACF Translation Fix",
+	"version": "1.0.0",
+	"description": "Fix missing ACF field keys on duplicated WPML translations.",
+	"author": "Dinesh Kesharwani",
+	"main": "wpml-acf-translation-fix.php",
+	"potfile": "wpml-acf-translation-fix.pot",
+	"textdomain": "wpml-acf-translation-fix",
+	"scripts": {
+		"test": "echo \"Error: no test specified\" && exit 1"
+	},
+	"devDependencies": {
+		"fs-extra": "^11.2.0",
+		"grunt": "^1.6.1",
+		"grunt-checktextdomain": "^1.0.1",
+		"grunt-wp-i18n": "^1.0.3"
+	}
+}
